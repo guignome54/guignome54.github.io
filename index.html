@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio – Technologies de l'Informatique</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="portfolio.js"></script>
+<style>
+
+</style>
+</head>
+<body>
+
+<div class="grid-bg"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">PORTFOLIO</div>
+  <div class="nav-tabs">
+    <button class="tab-btn active" onclick="showPage('page1')">01 / Profil</button>
+    <button class="tab-btn" onclick="showPage('page2')">02 / Compétences</button>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════════════
+     PAGE 1 – PROFIL
+══════════════════════════════════════ -->
+<section class="page active" id="page1">
+
+  <div class="hero">
+    <div class="hero-left">
+      <div class="hero-tag">Étudiant · EPHEC · TI</div>
+      <h1 class="hero-name">Guillaume<br><span>Ladrière</span></h1>
+      <p class="hero-title">Technologies de l'Informatique — Année académique 2025–2026</p>
+      <p class="hero-desc">
+        Passionné par l'informatique depuis mon adolescence, je suis actuellement en formation
+        Technologies de l'Informatique à l'EPHEC.
+        Je m'intéresse particulièrement aux infrastructures réseaux
+        et à la cybersécurité. Mon objectif est d'intégrer une équipe dynamique où je pourrais
+        mettre mes compétences techniques au service de projets concrets et innovants.
+        <br><br>
+        Ce portfolio retrace les activités d'acquisition de compétences que j'ai réalisées
+        tout au long de ces dernières années à l'EPHEC.
+      </p>
+    </div>
+
+    <div class="hero-right">
+      <div class="info-card">
+        <div class="info-card-label">Parcours</div>
+        <div class="info-card-value">
+          - Secondaire : Collège du Christ-roi Ottignies Louvain-la-Neuve. <br><br>
+
+          - Haute-école : Technologies de l'Informatique à l'EPHEC, Louvain-la-Neuve</div>
+      </div>
+
+      <div class="info-card">
+        <div class="info-card-label">Contact</div>
+          <div class="info-card-value">
+            guillaume.ladriere2@gmail.com
+            
+          </div>
+      </div>
+      <div class="info-card">
+        <div class="info-card-label">CV</div>
+        <div class="info-card-value"><a class="proof-link" href="CV.pdf">CV</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Points forts / faibles -->
+  <div class="sw-section">
+    <div class="info-card sw-block strengths">
+      <div class="sw-block-title"><span class="dot"></span> Points forts</div>
+      <ul class="sw-list">
+        <li>Maîtrise de l'anglais</li>
+        <li>Curiosité intellectuelle et apprentissage rapide de nouveaux outils</li>
+        <li>Expérience pratique en administration Linux et réseaux</li>
+        <li>Capacité à travailler en équipe et à communiquer clairement</li>
+        <li>Intérêt marqué pour la sécurité informatique</li>
+      </ul>
+    </div>
+    <div class="info-card sw-block weaknesses">
+      <div class="sw-block-title"><span class="dot"></span> Points à développer</div>
+      <ul class="sw-list">
+        <li>Gestion du temps et priorisation des tâches à améliorer</li>
+        <li>Confiance en soi lors des présentations orales</li>
+        <li>Connaissance en réseau et architecture à améliorer</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Projet professionnel -->
+  <div class="projet-section">
+    <p class="section-label">Projet professionnel</p>
+    <div class="projet-block">
+Mon projet professionnel est de développer une expérience internationale en travaillant quelques années à l'étranger,
+ afin d'acquérir de nouvelles perspectives et de renforcer mon adaptabilité dans un environnement multiculturel.
+À mon retour, je ne m'orienterais pas vers un master, mais je m'engagerais dans une démarche de formation continue :
+ je compte suivre des formations ciblées pour approfondir mes compétences et obtenir des certifications reconnues,
+  afin de valoriser concrètement mon parcours et mon expertise.
+    </div>
+  </div>
+
+</section>
+
+<!-- ══════════════════════════════════════
+     PAGE 2 – COMPÉTENCES
+══════════════════════════════════════ -->
+<section class="page" id="page2">
+  <div class="competences-wrap">
+
+    <div class="page2-header">
+        <h1>Activités d'acquisition<br>de <span>compétences</span></h1>
+    </div>
+    <div class='stats-bar'>
+        <div class="stats-box">
+            <span id="themes-count">0</span> thèmes
+        </div>
+
+        <div class="stats-box">
+            <span id="activities-count">0</span> activités
+        </div>
+
+        <div class="stats-box">
+            <span id="hours-count">0h</span>réelles
+        </div>
+        <div class="stats-box">
+            <span id="real-hours-count">0h</span> prestées
+        </div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Thème</th>
+            <th>Heures prestées</th>
+          <th>Heures réelles</th>
+            <th>Preuve</th>
+            <th>Analyse réflexive (résumé)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- RÉSEAU -->
+          <tr class="section-title">
+            <td colspan="6">Réseau</td>
+          </tr>
+
+          <tr>
+            <td style="color:var(--muted);font-size:0.75rem">01</td>
+            <td class="td-theme">Cybersecurity challenge</td>
+            <td><span class="hours-pill planned-hours">10h</span></td>
+            <td><span class="hours-pill real-hours">20h</span></td>
+            <td><a class="proof-link" href="Preuve cybersecurity challenge.png">Mail de confirmation</a></td>
+            <td class="reflexion-text">
+              Grâce à cette activité, j'ai pu développer mes connaissances en réseau et en analyse/recherche
+              de faille dans des fichiers/site web. Cette activité m'a beaucoup plu et je regrette un peu
+              de ne pas l'avoir faite les années précédentes. J'espère pouvoir participer à d'autres
+              challenges de ce type dans le futur.
+            </td>
+          </tr>
+
+          <tr>
+            <td style="color:var(--muted);font-size:0.75rem">02</td>
+            <td class="td-theme">Labo réseau physique</td>
+            <td><span class="hours-pill planned-hours">4h</span></td>
+            <td><span class="hours-pill real-hours">4h</span></td>
+            <td><a class="proof-link" href="Preuve labo physique reseau.png">Mail de confirmation</a></td>
+            <td class="reflexion-text">
+              Ce labo m'a permis d'apprendre les différentes façons d'utiliser un switch et un routeur de
+              façon réelle et non plus sur un ordinateur. Cela m'a également permis d'apprendre de nouvelles
+              méthodes d'applications de mes connaissances que je n'utilisais pas spécialement dans les routeurs fictifs.
+            </td>
+          </tr>
+
+          <tr>
+            <td style="color:var(--muted);font-size:0.75rem">03</td>
+            <td class="td-theme">Entrainement CCNA</td>
+            <td><span class="hours-pill planned-hours">0h</span></td>
+            <td><span class="hours-pill real-hours">20h</span></td>
+            <td><a class="proof-link" href="preuveCCNA.jpg">Livre</a></td>
+            <td class="reflexion-text">
+              Je suis en train de m'entrainer pour passer ma certification CCNA pour développer mes
+              connaissances en réseau et les certifier.
+            </td>
+          </tr>
+
+          <!-- SOFT SKILLS -->
+          <tr class="section-title">
+            <td colspan="6">Soft Skills</td>
+          </tr>
+
+          <tr>
+            <td style="color:var(--muted);font-size:0.75rem">04</td>
+            <td class="td-theme">Ultimate frisbee</td>
+            <td><span class="hours-pill planned-hours">10h</span></td>
+            <td><span class="hours-pill real-hours">350h</span></td>
+            <td><a class="proof-link" href="preuveUltimateFrisbeeEphec.jpg">Tournoi odt</a></td>
+            <td class="reflexion-text">
+              Cette activité est une activité sportive que je pratique deux fois par semaines depuis plus
+              de deux ans. Je joue dans le club de l'EPHEC. Ce sport m'a apporté beaucoup de choses :
+              la façon de jouer très fairplay, la cohésion d'équipe malgré les tensions,
+              l'activité physique et le dépassement de soi.
+            </td>
+          </tr>
+
+          <tr>
+            <td style="color:var(--muted);font-size:0.75rem">05</td>
+            <td class="td-theme">Mouvements de jeunesse</td>
+            <td><span class="hours-pill planned-hours">0h</span></td>
+            <td><span class="hours-pill real-hours">500h</span></td>
+            <td><a class="proof-link" href="preuveMouvemeentJeunesse.png">Mail d'une réunion</a></td>
+            <td class="reflexion-text">
+              Les mouvements de jeunesse (baladins) m'ont donné l'occasion de prendre des responsabilités
+              en tant que chef. J'ai expérimenté et expérimente toujours les difficultés à diriger un groupe
+              non structuré au départ. Cela m'a fait découvrir les avantages d'une écoute active des autres
+              et de leurs soucis.
+            </td>
+          </tr>
+
+          <tr>
+            <td style="color:var(--muted);font-size:0.75rem">06</td>
+            <td class="td-theme">Job d'étudiant</td>
+            <td><span class="hours-pill planned-hours">0h</span></td>
+            <td><span class="hours-pill real-hours">1000h</span></td>
+            <td><a class="proof-link" href="Preuve job étudiant.pdf">Contrat de travail</a></td>
+            <td class="reflexion-text">
+              J'ai travaillé dans un Intermarché. Ce job d'étudiant m'a donné une première expérience
+              dans le monde du travail. Il m'a permis d'expérimenter les relations entre collègues et avec
+              les clients au sein d'un même endroit, de travailler sous pression, d'apprendre à gérer des
+              tâches en fonction des priorités.
+            </td>
+          </tr>
+
+
+          <!-- ANGLAIS -->
+          <tr class="section-title">
+            <td colspan="6">Anglais</td>
+          </tr>
+
+          <tr>
+            <td style="color:var(--muted);font-size:0.75rem">07</td>
+            <td class="td-theme">Tutorat</td>
+            <td><span class="hours-pill planned-hours">9h</span></td>
+            <td><span class="hours-pill real-hours">9h</span></td>
+            <td><a class="proof-link" href="validation tutorat.png">Confirmation d'activité</a></td>
+            <td class="reflexion-text">
+              Grâce à cette activité, j'ai pu aider un étudiant à améliorer ses compétences en anglais.
+              J'ai également pu développer les miennes en tant que tuteur et perfectionner mon anglais.
+            </td>
+          </tr>
+
+          <!-- DÉCHET NUMÉRIQUE -->
+          <tr class="section-title">
+            <td colspan="6">Déchet numérique</td>
+          </tr>
+
+          <tr>
+            <td style="color:var(--muted);font-size:0.75rem">08</td>
+            <td class="td-theme">Soirée Fix IT 2025</td>
+            <td><span class="hours-pill planned-hours">2h</span></td>
+            <td><span class="hours-pill real-hours">2h</span></td>
+            <td><a class="proof-link" href="#">mail de confirmation</a></td>
+            <td class="reflexion-text">
+              Cette formation m'a permis d'apprendre de nouveaux outils open-source ainsi que la façon
+              de démonter et remonter des appareils électroniques (téléphone et pc).
+            </td>
+          </tr>
+
+          <tr>
+            <td style="color:var(--muted);font-size:0.75rem">09</td>
+            <td class="td-theme">Soirée Fix IT 2026</td>
+            <td><span class="hours-pill planned-hours">2h</span></td>
+            <td><span class="hours-pill real-hours">2h</span></td>
+            <td><a class="proof-link" href="#">mail de confirmation</a></td>
+            <td class="reflexion-text">
+              Cette formation m'a permis d'apprendre l'impact du numérique sur la planète ainsi que les
+              différentes technologies utilisables pour remédier aux déchets du numérique.
+            </td>
+          </tr>
+
+          <!-- JOB EPHEC -->
+          <tr class="section-title">
+            <td colspan="6">Job EPHEC</td>
+          </tr>
+
+          <tr>
+            <td style="color:var(--muted);font-size:0.75rem">10</td>
+            <td class="td-theme">Salon SIEP</td>
+            <td><span class="hours-pill planned-hours">4h</span></td>
+            <td><span class="hours-pill real-hours">4h</span></td>
+            <td><a class="proof-link" href="Preuve_SIEP.png">Mail de confirmation</a></td>
+            <td class="reflexion-text">
+              Cette activité m'a permis d'aider les plus jeunes à se renseigner sur leurs prochaines études
+              ainsi que de décrire le cursus actuel à l'EPHEC en Technologie de l'Informatique.
+            </td>
+          </tr>
+
+          <!-- FORMATION EN LIGNE -->
+          <tr class="section-title">
+            <td colspan="6">Formation en ligne</td>
+          </tr>
+
+          <tr>
+            <td style="color:var(--muted);font-size:0.75rem">11</td>
+            <td class="td-theme">Déployer un plan de sauvegarde informatique</td>
+            <td><span class="hours-pill planned-hours">5h</span></td>
+            <td><span class="hours-pill real-hours">7h</span></td>
+            <td><a class="proof-link" href="deployer_plan_sauvegarde.png">Screenshot</a></td>
+            <td class="reflexion-text">
+              Cette formation m'a permis de comprendre les enjeux d'une politique de sauvegarde robuste
+              et d'apprendre à utiliser Veeam Backup.
+            </td>
+          </tr>
+
+          <tr>
+            <td style="color:var(--muted);font-size:0.75rem">12</td>
+            <td class="td-theme">Découverte de l'univers de la cybersécurité</td>
+            <td><span class="hours-pill planned-hours">5h</span></td>
+            <td><span class="hours-pill real-hours">8h</span></td>
+            <td><a class="proof-link" href="cybersécu.png">Screenshot</a></td>
+            <td class="reflexion-text">
+              Cette formation m'a permis de découvrir l'écosystème global de la cybersécurité et les
+              différents métiers du secteur.
+            </td>
+          </tr>
+          <tr>
+            <td style="color:var(--muted);font-size:0.75rem">013</td>
+            <td class="td-theme">Réaliser un test d'intrusion Web</td>
+            <td><span class="hours-pill planned-hours">10h</span></td>
+            <td><span class="hours-pill real-hours">10h</span></td>
+            <td><a class="proof-link" href="testIntrusion.png">Screenshot</a></td>
+            <td class="reflexion-text">
+              Cette formation m'a permis d'apprendre à réaliser un pentest de A à Z sur une application web.
+              Elle m'a aussi appris à adopter la posture légale et méthodologique d'un pentester professionnel.
+            </td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+</section>
+
+
+</body>
+</html>
